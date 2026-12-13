@@ -1,0 +1,8 @@
+# Copy this file to .dev.vars and fill in your values
+# NEVER commit .dev.vars - it's in .gitignore
+
+BETTER_AUTH_SECRET="your-secret-here-min-32-chars"
+BETTER_AUTH_URL="http://localhost:8787"
+
+# For production, set BETTER_AUTH_URL to your deployed Worker URL
+# and use `wrangler secret put BETTER_AUTH_SECRET` for the secret
